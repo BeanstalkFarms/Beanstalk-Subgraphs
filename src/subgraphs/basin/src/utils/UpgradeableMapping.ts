@@ -45,7 +45,8 @@ export const UPGRADEABLE_MAPPING: UpgradeableMapping[] = [
     proxy: BeanstalkArb.BEAN_WBTC,
     boredWells: [
       Address.fromString("0xB147fF6E2fD05Ad3Db185028BeB3CCe4DCb12B72"),
-      Address.fromString("0xd4baA4197Aa17c7f27A2465073de33690d77Ec7E")
+      Address.fromString("0xd4baA4197Aa17c7f27A2465073de33690d77Ec7E"),
+      Address.fromString("0x30056953761b4885b28086BD389C50575B2a379f")
     ]
   },
   {
@@ -53,7 +54,9 @@ export const UPGRADEABLE_MAPPING: UpgradeableMapping[] = [
     boredWells: [
       Address.fromString("0xdC29769DB1cAA5cab41835Ef9A42BecDE80de028"),
       Address.fromString("0xEaDDD2848e962817FD565eA269a7fEDb0588b3F4"),
-      Address.fromString("0x43911F82305Be524Ebde2a6b8ddc996eb5E0022C")
+      Address.fromString("0x43911F82305Be524Ebde2a6b8ddc996eb5E0022C"),
+      Address.fromString("0xF38B9bbCB05e808B960f7182dd2D1dd1f7B7B68a"),
+      Address.fromString("0xda27465b1E56E34f86777005aB29a3d1A946f6E2")
     ]
   },
   {
@@ -61,7 +64,9 @@ export const UPGRADEABLE_MAPPING: UpgradeableMapping[] = [
     boredWells: [
       Address.fromString("0xAcFb4644B708043AD6eff1Cc323fDa374Fe6d3cE"),
       Address.fromString("0xdE8317A2A31a1684e2E4bEcedEc17700718630D8"),
-      Address.fromString("0x1BEb65b8382cB9C1428244AD5F8f4De2f26AD008")
+      Address.fromString("0x1BEb65b8382cB9C1428244AD5F8f4De2f26AD008"),
+      Address.fromString("0xDCa965D091CC0838E27DfC35c6af1b373C0f8CEf"),
+      Address.fromString("0xefea90E08455Bb4BcE3AE13eD1720fA56282f8D4")
     ]
   }
 ];

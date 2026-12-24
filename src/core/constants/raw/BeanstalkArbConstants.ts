@@ -29,6 +29,8 @@ export const WELL_CP2 = Address.fromString("0xbA1500c28C8965521f47F17Fc21A7829D6
 export const WELL_STABLE2 = Address.fromString("0xba150052e11591D0648b17A0E608511874921CBC");
 export const WELL_CP2_121 = Address.fromString("0xBA15000450Bf6d48ec50BD6327A9403E401b72b4");
 export const WELL_STABLE2_121 = Address.fromString("0xba150052e11591D0648b17A0E608511874921CBC");
+// Used by BEAN:USDC and BEAN:USDT since block 536334479
+export const WELL_STABLE2_DEC_2026 = Address.fromString("0x9a87E68a7F761bFef20da3e4d8E16C6811E59976");
 
 // Milestone
 
