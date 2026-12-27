@@ -24,5 +24,20 @@
     "matchstick-as": "^0.6.0",
     "prettier": "^3.3.3"
   },
+  "overrides": {
+    "axios": "^0.36.0",
+    "bn.js@4": "^4.12.3",
+    "cross-spawn": "^7.1.1",
+    "ejs": "^3.1.10",
+    "glob@>=9": "^14.0.6",
+    "immutable": "^4.3.9",
+    "js-yaml@3": "^3.15.2",
+    "parse-duration": "^2.1.3",
+    "protobufjs": "^7.6.6",
+    "semver": "^7.8.6",
+    "tar": "^8.0.2",
+    "uuid": "^11.1.1",
+    "yaml": "^1.10.3"
+  },
   "private": true
 }

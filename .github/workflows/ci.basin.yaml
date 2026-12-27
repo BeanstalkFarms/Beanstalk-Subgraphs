@@ -6,6 +6,10 @@ on:
     paths:
       - "src/subgraphs/basin/**"
       - "src/core/**"
+      - "scripts/**"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/ci.basin.yaml"
 
 jobs:
   compile:
@@ -40,7 +44,8 @@ jobs:
       - name: Build Subgraph
         run: npm run build basin arbitrum
   test:
-    runs-on: ubuntu-latest
+    # The pinned Graph CLI supports the Matchstick Linux binary up to Ubuntu 22.
+    runs-on: ubuntu-22.04
     name: Test
     steps:
       - name: Check out source repository
