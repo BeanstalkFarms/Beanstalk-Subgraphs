@@ -3,10 +3,14 @@
 ROOT_DIR="$(dirname "$(realpath "$0")")"
 cd $ROOT_DIR
 
+# Set when a subgraph fails, so that the script does not report success.
+FAILED=0
+
 test() {
     subgraph_dir="../src/subgraphs/$1"
     cd $subgraph_dir
-    graph test
+    # Pinned, so that a new Matchstick release cannot change the result.
+    graph test --version 0.6.0 || FAILED=1
     cd $ROOT_DIR
 }
 
@@ -48,3 +52,4 @@ process_subgraph() {
     fi
 }
 process_subgraph "$1"
+exit $FAILED
